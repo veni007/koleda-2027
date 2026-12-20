@@ -6,19 +6,30 @@
 <title>Снежна топка от Вени</title>
 <meta name="claude:search" content="Интерактивна коледна картичка за Коледа 2026 и Нова 2027 година във вид на снежна топка. Посетителят разклаща стъклената топка с докосване, вътре завалява сняг, появява се лично пожелание върху кремава хартия и се тегли късмет на висящ етикет, под звуците на мелодия като музикална кутия. Смарагдово зелено, злато и крем. Новогодишна картичка, снежно кълбо, късмети.">
 <meta name="description" content="Разклати снежната топка, прочети пожеланието и изтегли своя късмет за 2027 година.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://veni007.github.io/koleda-2027/">
+<meta property="og:site_name" content="Снежна топка от Вени">
+<meta property="og:locale" content="bg_BG">
 <meta property="og:title" content="Снежна топка от Вени">
-<meta property="og:description" content="Разклати снежната топка, прочети пожеланието и изтегли своя късмет за 2027 година.">
-<meta property="og:image" content="https://veni007.github.io/koleda-2027/thumb.png">
+<meta property="og:description" content="Коледна картичка с топли пожелания от мен за теб. Разклати снежната топка, гледай как завалява и изтегли своето късметче за 2027 година! ❄">
+<meta property="og:image" content="https://veni007.github.io/koleda-2027/thumb.png?v=2">
+<meta property="og:image:secure_url" content="https://veni007.github.io/koleda-2027/thumb.png?v=2">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://veni007.github.io/koleda-2027/">
-<meta property="og:type" content="website">
+<meta property="og:image:alt" content="Снежна топка с къщичка, елхи и надпис 2027 върху тъмнозелен фон">
 <meta name="twitter:card" content="summary_large_image">
-<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;600;700&family=Marck+Script&display=swap&subset=cyrillic" rel="stylesheet">
+<meta name="twitter:title" content="Снежна топка от Вени">
+<meta name="twitter:description" content="Коледна картичка с топли пожелания от мен за теб. Разклати снежната топка, гледай как завалява и изтегли своето късметче за 2027 година! ❄">
+<meta name="twitter:image" content="https://veni007.github.io/koleda-2027/thumb.png?v=2">
+<meta name="twitter:image:alt" content="Снежна топка с къщичка, елхи и надпис 2027 върху тъмнозелен фон">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Golos+Text:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--em:#0c3a2d;--deep:#05201a;--gold:#e9b949;--gold2:#f7d98b;--cream:#fbf3df;--paper:#f6ecd2;--red:#b5302a;--ink:#f8f3e6;--soft:#c8dccf;--line:rgba(233,185,73,.4);--pink:#1d3b30}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;background:radial-gradient(90% 70% at 50% 30%,#14503e 0%,var(--em) 40%,var(--deep) 100%) fixed,var(--deep);min-height:100vh}
+body{margin:0;color:var(--ink);font:16px/1.6 "Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip;background:radial-gradient(90% 70% at 50% 30%,#14503e 0%,var(--em) 40%,var(--deep) 100%) fixed,var(--deep);min-height:100vh}
 h1,h2,h3{font-family:Prata,Georgia,serif;font-weight:400;line-height:1.12;margin:0}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
@@ -31,24 +42,27 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offs
 
 <style>
 #bokeh{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.tools{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:40;display:flex;gap:8px}
-.tools button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(4,28,22,.6);backdrop-filter:blur(8px);display:grid;place-items:center}
-.tools svg{width:20px;height:20px;stroke:var(--gold2);fill:none;stroke-width:1.6}
-.tools button[aria-pressed=true]{background:rgba(233,185,73,.2)}
+.tools{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;z-index:40;display:flex;gap:8px}
+.tools button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px 6px 10px;border-radius:999px;border:1.5px solid var(--gold);background:#06261d;color:var(--cream);font-size:14px;font-weight:600;line-height:1.2;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.tools svg{width:20px;height:20px;flex:none;stroke:var(--gold2);fill:none;stroke-width:1.8}
+.tools button[aria-pressed=true]{background:var(--gold);color:#16261f;border-color:var(--gold)}
+.tools button[aria-pressed=true] svg{stroke:#16261f}
+@media(max-width:400px){.tools{right:8px;gap:6px}.tools button{font-size:13px;padding:6px 11px 6px 8px}}
 main{position:relative;z-index:2}
 .scene{min-height:100svh;display:grid;place-items:center;padding:76px 18px 40px;transition:opacity .9s}
 .scene.out{opacity:0;pointer-events:none}
 </style>
 <canvas id="bokeh" aria-hidden="true"></canvas>
 <div class="tools">
-  <button id="calmBtn" aria-pressed="false" title="Намали анимациите" aria-label="Намали анимациите"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-6 4 12 3-6h4"/></svg></button>
-  <button id="soundBtn" aria-pressed="false" aria-label="Включи музиката" title="Музика"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="sndWave" class="hide" d="M16 9c1.5 1.5 1.5 4.5 0 6M18.5 6.5c3 3 3 8 0 11"/><path id="sndOff" d="M16 9l5 6M21 9l-5 6"/></svg></button>
+  <button id="calmBtn" aria-pressed="false" title="Намали анимациите"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-6 4 12 3-6h4"/></svg><span id="calmTxt">Анимации: вкл.</span></button>
+  <button id="soundBtn" aria-pressed="false" title="Включи музиката"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="sndWave" class="hide" d="M16 9c1.5 1.5 1.5 4.5 0 6M18.5 6.5c3 3 3 8 0 11"/><path id="sndOff" d="M16 9l5 6M21 9l-5 6"/></svg><span id="sndTxt">Музика: изкл.</span></button>
 </div>
 
 <main>
 <style>
 .intro{text-align:center;max-width:720px;width:100%}
 .kick{color:var(--gold);font-weight:700;font-size:14px;letter-spacing:.05em;margin:0 0 10px}
+.kick span{white-space:nowrap}
 .intro h1{font-size:clamp(34px,6.4vw,60px);color:var(--cream);margin-bottom:8px}
 .intro .sub{color:var(--soft);margin:0 auto 18px;max-width:520px}
 .globe{position:relative;width:min(340px,76vw);aspect-ratio:300/360;margin:0 auto;border:0;padding:0;background:none;touch-action:none;transform-origin:50% 85%}
@@ -73,7 +87,7 @@ main{position:relative;z-index:2}
 </style>
 <section class="scene" id="sIntro">
   <div class="intro">
-    <p class="kick">КОЛЕДА 2026 · НОВА 2027 · ОТ ВЕНИ</p>
+    <p class="kick"><span>КОЛЕДА 2026</span> · <span>НОВА ГОДИНА 2027</span> · <span>ОТ ВЕНИ</span></p>
     <h1>Вълшебство в стъкло</h1>
     <p class="sub">Вътре те чака пожелание. Разклати топката и гледай как завалява.</p>
     <button class="globe" id="globe" aria-label="Разклати снежната топка">
@@ -239,7 +253,7 @@ const root=document.documentElement;
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(store.get('sg-calm')!==null)calm=store.get('sg-calm');
-function applyCalm(){root.toggleAttribute('data-calm',calm);$('calmBtn').setAttribute('aria-pressed',calm);$('calmBtn').title=calm?'Пълни анимации':'Намали анимациите';$('calmBtn').setAttribute('aria-label',$('calmBtn').title)}
+function applyCalm(){root.toggleAttribute('data-calm',calm);$('calmBtn').setAttribute('aria-pressed',calm);$('calmBtn').title=calm?'Включи пълните анимации':'Намали анимациите';$('calmTxt').textContent=calm?'Анимации: намалени':'Анимации: вкл.'}
 applyCalm();
 
 const F=[
@@ -354,7 +368,7 @@ function schedule(){
     evIdx++;if(evIdx>=EV.length){evIdx=0;loopStart+=LOOP*BEAT}}
 }
 function setSound(on){soundOn=on;if(ac){const t=ac.currentTime;master.gain.cancelScheduledValues(t);master.gain.setValueAtTime(master.gain.value,t);master.gain.linearRampToValueAtTime(on?.9:0,t+(on?1:.3))}
-  $('soundBtn').setAttribute('aria-pressed',on);$('soundBtn').setAttribute('aria-label',on?'Изключи музиката':'Включи музиката');$('sndWave').classList.toggle('hide',!on);$('sndOff').classList.toggle('hide',on)}
+  $('soundBtn').setAttribute('aria-pressed',on);$('soundBtn').title=on?'Изключи музиката':'Включи музиката';$('sndTxt').textContent=on?'Музика: вкл.':'Музика: изкл.';$('sndWave').classList.toggle('hide',!on);$('sndOff').classList.toggle('hide',on)}
 function startMusic(){unlockAudio();initAudio();if(!ac)return;unlockAudio();clearInterval(timer);loopStart=ac.currentTime+.25;evIdx=0;timer=setInterval(schedule,120);schedule();setSound(true)}
 document.addEventListener('visibilitychange',()=>{if(!ac)return;document.hidden?ac.suspend():ac.resume()});
 $('soundBtn').addEventListener('click',()=>{if(!timer){startMusic();return}unlockAudio();setSound(!soundOn)});
@@ -400,10 +414,18 @@ globe.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,d:0}});
 globe.addEventListener('pointermove',e=>{if(!drag)return;const d=Math.hypot(e.clientX-drag.x,e.clientY-drag.y);drag.d+=d;drag.x=e.clientX;drag.y=e.clientY;if(drag.d>90){drag.d=0;doShake(1.4)}});
 addEventListener('pointerup',()=>{drag=null});
 let shaken=0;
+// музиката се пуска САМО от бутона „Музика“ – тук не се стартира нищо
+function revealIntoView(){
+  if($('sIntro').classList.contains('hide'))return;
+  const r=$('reveal').getBoundingClientRect(),vh=innerHeight,pad=24;
+  if(r.top>=pad&&r.bottom<=vh-pad)return;
+  const reduce=calm||matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const target=scrollY+r.bottom-vh+pad;
+  window.scrollTo({top:Math.max(0,Math.min(target,scrollY+r.top-pad)),behavior:reduce?'auto':'smooth'});
+}
 globe.addEventListener('click',()=>{
-  if(!timer)startMusic();else unlockAudio();
   doShake(1.2);shaken++;
-  if(shaken===1){$('cue').classList.add('hide');setTimeout(()=>{globe.classList.add('lit');$('reveal').classList.add('on');chime()},calm?0:900)}
+  if(shaken===1){$('cue').classList.add('hide');setTimeout(()=>{globe.classList.add('lit');$('reveal').classList.add('on');chime();revealIntoView()},calm?0:900)}
 });
 
 /* ---------- Сцени ---------- */
@@ -424,7 +446,6 @@ const modal=$('modal');let opener=null;
 function flakes(n){n=calm?6:n;for(let i=0;i<n;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()<.5?'❄':'✦';f.style.left=innerWidth/2+'px';f.style.top=innerHeight*.35+'px';const a=Math.random()*6.283,r=60+Math.random()*180;f.style.setProperty('--x',Math.cos(a)*r+'px');f.style.setProperty('--y',Math.sin(a)*r+'px');f.style.color=Math.random()<.4?'#f7d98b':'#fff';f.style.fontSize=(10+Math.random()*12)+'px';document.body.appendChild(f);setTimeout(()=>f.remove(),1800)}}
 function openLuck(e){
   if(e&&e.currentTarget)opener=e.currentTarget;
-  if(!timer)startMusic();else unlockAudio();
   if(document.body.contains(globe)&&globe.offsetParent)doShake(1.3);
   const note=drawFortune();
   $('cat').textContent='ТВОЯТ КЪСМЕТ ЗА 2027 · '+current[0].toUpperCase()+note;$('fortune').textContent=current[1];
