@@ -209,7 +209,7 @@
     </a>
     <div class="controls">
       <button class="toggle" id="animToggle" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span>Анимации: <span id="animState">вкл.</span></button>
-      <button class="toggle" id="musicToggle" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span>Музика: <span id="musicState">изкл.</span></button>
+      <button class="toggle" id="musicToggle" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span>Музика: <span id="musicState">вкл.</span></button>
     </div>
   </div>
 
@@ -460,7 +460,7 @@
 
   var musicToggle = document.getElementById("musicToggle");
   var musicState = document.getElementById("musicState");
-  var audioCtx = null, musicTimer = null, musicOn = false;
+  var audioCtx = null, musicTimer = null, musicOn = true, musicStarted = false;
   var NOTES = { C4:261.63, D4:293.66, E4:329.63, F4:349.23, G4:392.00, A4:440.00, B4:493.88, C5:523.25, D5:587.33, E5:659.25, G5:783.99 };
   var MELODY = [
     ["E4",1],["E4",1],["E4",2],["E4",1],["E4",1],["E4",2],
@@ -500,19 +500,26 @@
     }
     musicTimer = setTimeout(function(){ if (musicOn) schedulePhrase(); }, total * BEAT * 1000);
   }
+  function startMusic(){
+    if (!audioCtx){
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      audioCtx = new AC();
+    }
+    audioCtx.resume();
+    if (!musicStarted){ musicStarted = true; schedulePhrase(); }
+  }
+  document.addEventListener("pointerdown", function(e){
+    if (musicOn && !musicStarted && e.target !== musicToggle && !musicToggle.contains(e.target)) startMusic();
+  }, { passive: true });
   musicToggle.addEventListener("click", function(){
     if (!musicOn){
-      if (!audioCtx){
-        var AC = window.AudioContext || window.webkitAudioContext;
-        if (!AC) return;
-        audioCtx = new AC();
-      }
-      audioCtx.resume();
       musicOn = true;
-      schedulePhrase();
+      startMusic();
     } else {
       musicOn = false;
       if (musicTimer) clearTimeout(musicTimer);
+      musicStarted = false;
       if (audioCtx) audioCtx.suspend();
     }
     musicToggle.setAttribute("aria-pressed", String(musicOn));
