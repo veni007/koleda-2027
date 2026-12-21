@@ -167,6 +167,33 @@
     .greeting{font-size:15px;line-height:1.5}
     .divider{margin:14px 0 10px}
   }
+
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{overflow-x:hidden}
+  .wrap{width:100%}
+  @media (max-width:1100px) and (orientation:portrait){
+    .wrap{padding:8px 12px max(8px, env(safe-area-inset-bottom,0px))}
+    .topbar{flex-direction:column;align-items:center;gap:6px;width:100%}
+    .brand{max-width:100%;justify-content:center}
+    .brand img{width:40px;height:40px}
+    .brand .school-name{font-size:clamp(14px,4.2vw,17px);white-space:normal;text-align:center}
+    .brand .school-sub{font-size:10.5px;text-align:center}
+    .controls{justify-content:center;flex-wrap:wrap}
+    .toggle{min-height:34px;padding:5px 11px;font-size:12.5px}
+    .stage{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:0;justify-items:center;width:100%}
+    .tree-box{height:100%;width:auto;max-width:88vw;min-height:0;align-self:center}
+    .panel{text-align:center;padding-bottom:2px;max-width:100%}
+    .eyebrow{display:none}
+    h1{font-size:clamp(28px,8vw,36px);margin:2px 0 5px}
+    .greeting{font-size:13.5px;line-height:1.45;margin:0 auto;max-width:94vw}
+    .signature{margin-top:6px;font-size:12.5px;line-height:1.4}
+    .signature strong{display:inline;font-size:13.5px;margin:0}
+    .divider{display:none}
+    .hint{display:inline;font-size:12.5px}
+    .counter-row{justify-content:center;margin-top:6px}
+    .progress{max-width:110px}
+    .counter{font-size:12.5px}
+  }
 </style>
 </head>
 <body>
