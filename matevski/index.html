@@ -194,6 +194,18 @@
     .progress{max-width:110px}
     .counter{font-size:12.5px}
   }
+
+  @media (orientation:portrait){
+    .wrap{max-width:100vw;overflow:hidden}
+    .topbar{flex-direction:column;align-items:center;width:100%}
+    .brand{flex-direction:column;align-items:center;gap:4px;max-width:96vw}
+    .brand img{width:38px;height:38px}
+    .brand .school-name{white-space:normal;text-align:center;font-size:15px;line-height:1.2}
+    .brand .school-sub{text-align:center;font-size:10px;letter-spacing:.1em}
+    .controls{max-width:96vw}
+    .toggle{font-size:12px;padding:5px 10px}
+    .greeting,.signature,.hint{max-width:94vw}
+  }
 </style>
 </head>
 <body>
