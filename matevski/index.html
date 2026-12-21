@@ -211,6 +211,22 @@
   .ornament.small{width:max(20px,6.5%)}
   .ornament.large{width:max(26px,9.5%)}
   .ornament::before{width:10px;height:7px;top:-6px}
+
+  .ornament{
+    box-shadow:0 4px 10px rgba(3,18,36,.45), inset 0 -6px 10px rgba(0,0,0,.22), inset 0 4px 8px rgba(255,255,255,.35), 0 0 0 1px rgba(232,199,102,.55);
+  }
+  .ornament::before{
+    width:2px;height:9px;top:-10px;border-radius:0;
+    background:linear-gradient(180deg,rgba(232,199,102,0),rgba(232,199,102,.9));
+  }
+  .ornament::after{
+    left:22%;top:16%;width:26%;height:18%;
+    background:rgba(255,255,255,.75);filter:blur(2px);
+  }
+  .ornament.blue{background:radial-gradient(circle at 34% 28%, #bcd9f2, #4a90c9 52%, #1c4f7d 100%)}
+  .ornament.silver{background:radial-gradient(circle at 34% 28%, #ffffff, #d7e2ec 52%, #93a9bc 100%)}
+  .ornament.gold{background:radial-gradient(circle at 34% 28%, #f7e7ae, #e3c15c 52%, #a37f1c 100%)}
+  .ornament.light{background:radial-gradient(circle at 34% 28%, #eef6fd, #b9d6ef 52%, #6f9fc4 100%)}
 </style>
 </head>
 <body>
