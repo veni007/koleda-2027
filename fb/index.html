@@ -133,7 +133,7 @@ main{position:relative;z-index:2}
     <div class="cue" id="cue"><i>✋</i> Докосни или плъзни, за да я разклатиш</div>
     <div class="reveal" id="reveal">
       <h2>Весела Коледа!</h2>
-      <button class="go" id="readBtn">Прочети пожеланието</button>
+      <button class="go" id="readBtn">Прочети пожеланието</button> <button class="go" id="luckBtn0">❄ Изтегли късмет</button>
     </div>
   </div>
 </section>
@@ -453,7 +453,7 @@ function openLuck(e){
   setTimeout(()=>{modal.classList.add('open');requestAnimationFrame(()=>requestAnimationFrame(()=>{modal.classList.add('show');chime();flakes(26);$('another').focus({preventScroll:true})}))},calm?0:650);
 }
 function closeLuck(){modal.classList.remove('show','open');opener&&opener.focus({preventScroll:true})}
-$('luckBtn').addEventListener('click',openLuck);$('luckBtn2').addEventListener('click',openLuck);
+$('luckBtn').addEventListener('click',openLuck);$('luckBtn0').addEventListener('click',openLuck);$('luckBtn2').addEventListener('click',openLuck);
 $('another').addEventListener('click',()=>{modal.classList.remove('show');setTimeout(()=>{modal.classList.remove('open');openLuck()},calm?0:300)});
 $('closeModal').addEventListener('click',closeLuck);
 modal.addEventListener('click',e=>{if(e.target===modal)closeLuck()});
